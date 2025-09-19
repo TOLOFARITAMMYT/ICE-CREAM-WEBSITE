@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ice Cream Delights - Order Online</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Add Google Fonts for modern typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div id="preloader" aria-hidden="true">
+    <div class="spinner" role="status" aria-label="Loading"></div>
+    <span class="sr-only">Loading...</span>
+  </div>
+    <header>
+        <nav>
+            <div class="logo">
+                <i class="fas fa-ice-cream"></i> Ice Cream Delights
+            </div>
+            <div class="nav-links">
+                <a href="#hero">Home</a>
+                <a href="#menu">Menus</a>
+                <a href="#promo">Promo</a>
+                <a href="#order-form">Delivery</a>
+            </div>
+            <div class="nav-icons">
+                <a href="#"><i class="fas fa-search"></i></a>
+                <a href="#"><i class="fas fa-truck"></i></a>
+                <a href="#cart"><i class="fas fa-shopping-bag"></i> <span id="cart-count">0</span></a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero">
+            <div class="hero-content">
+                <div class="hero-text reveal">
+                    <div class="decorative-elements">
+                        <i class="fas fa-star star-icon"></i>
+                        <i class="fas fa-star star-icon"></i>
+                        <i class="fas fa-star star-icon"></i>
+                        <span class="squiggly-line">~</span>
+                    </div>
+                    <h2>Enjoy Your <br><span>Every Bite.</span></h2>
+                    <p>Ice Cream taste bette when you eat <br> it with your family and friends.</p>
+                    <button class="order-now-btn">Order Now</button>
+                </div>
+                <div class="hero-image reveal">
+                    <img src="https://images.unsplash.com/photo-1629305711298-f15d22636508?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Delicious Ice Cream">
+                    <div class="price-tag">
+                        $25 <i class="fas fa-plus"></i>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="promo">
+            <h2>Special Offers</h2>
+            <div class="promo-slider">
+                <div class="promo-item reveal">
+                    <img src="https://images.unsplash.com/photo-1580915415177-3223ac7d131b?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Cupcake">
+                    <div class="promo-details">
+                        <h3>Limited Offer</h3>
+                        <p>by using promocode only <span>$10</span></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="menu">
+            <h2>Our Flavors</h2>
+            <div class="flavor-grid">
+                <div class="flavor-card reveal">
+                    <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Vanilla">
+                    <h3>Classic Vanilla</h3>
+                    <p>Creamy vanilla bean ice cream</p>
+                    <p class="price">$4.99</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+                <div class="flavor-card">
+                    <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Chocolate">
+                    <h3>Rich Chocolate</h3>
+                    <p>Decadent chocolate ice cream</p>
+                    <p class="price">$5.99</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+                <div class="flavor-card">
+                    <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Strawberry">
+                    <h3>Fresh Strawberry</h3>
+                    <p>Real strawberry ice cream</p>
+                    <p class="price">$5.49</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+                <div class="flavor-card">
+                    <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Mint Chocolate Chip">
+                    <h3>Mint Chocolate Chip</h3>
+                    <p>Cool mint with chocolate chips</p>
+                    <p class="price">$5.79</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+                <div class="flavor-card">
+                    <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Cookie Dough">
+                    <h3>Cookie Dough</h3>
+                    <p>Vanilla with cookie dough pieces</p>
+                    <p class="price">$6.29</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Love of Ice Cream -->
+        <section id="love-for-icecream">
+            <div class="container">
+                <h2>Our Passion for Ice Cream</h2>
+                <div class="love-content">
+                    <div class="love-text reveal">
+                        <p>Ice cream isn't just a dessert; it's a feeling, a memory, a simple joy that brings smiles to faces of all ages. From the first lick to the last spoonful, it's a delightful journey of flavors and textures. We pour our heart and soul into crafting every scoop, using only the finest ingredients to create moments of pure happiness for you and your loved ones.</p>
+                        <p>Whether it's a hot summer day or a cozy evening indoors, ice cream is the perfect companion. It's the sweet ending to a meal, the highlight of a celebration, or just a little treat to brighten your day. Join us in celebrating the simple, extraordinary pleasure of ice cream!</p>
+                    </div>
+                    <div class="love-image reveal">
+                        <img src="https://images.unsplash.com/photo-1497034825429-c343d7c6ec1f?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="People enjoying ice cream">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Customer Comments -->
+        <section id="testimonials">
+            <div class="container">
+                <h2>What Our Customers Say</h2>
+                <div class="testimonials-slider">
+                    <div class="testimonial-card reveal">
+                        <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Customer 1">
+                        <p class="comment">"The ice cream here is absolutely divine! So many unique flavors and the quality is superb. Fast delivery too!"</p>
+                        <p class="customer-name">- Jane Doe</p>
+                    </div>
+                    <div class="testimonial-card">
+                        <img src="https://randomuser.me/api/portraits/men/76.jpg" alt="Customer 2">
+                        <p class="comment">"My go-to place for ice cream delivery. Always fresh and delicious. The ordering process is easy and the staff are friendly."</p>
+                        <p class="customer-name">- John Smith</p>
+                    </div>
+                    <div class="testimonial-card">
+                         <img src="https://randomuser.me/api/portraits/women/80.jpg" alt="Customer 3">
+                        <p class="comment">"Amazing variety and fantastic taste. The responsive design of the website made it super easy to order from my phone!"</p>
+                        <p class="customer-name">- Sarah Brown</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="order-form">
+            <h2>Place Your Order</h2>
+            <form id="delivery-form" class="reveal">
+                <div class="form-group">
+                    <label for="name">Full Name:</label>
+                    <input type="text" id="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone Number:</label>
+                    <input type="tel" id="phone" required>
+                </div>
+                <div class="form-group">
+                    <label for="address">Delivery Address:</label>
+                    <textarea id="address" required></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="instructions">Special Instructions:</label>
+                    <textarea id="instructions"></textarea>
+                </div>
+                <button type="submit" class="order-btn">Place Order</button>
+            </form>
+        </section>
+    </main>
+
+    <div id="cart-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Your Cart</h2>
+            <div id="cart-items"></div>
+            <div class="cart-total">
+                <h3>Total: $<span id="total-amount">0.00</span></h3>
+            </div>
+            <button id="checkout-btn">Proceed to Checkout</button>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 Ice Cream Delights. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
